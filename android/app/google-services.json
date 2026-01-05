@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "459084135822",
+    "project_id": "flutter-masterclass-31c75",
+    "storage_bucket": "flutter-masterclass-31c75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459084135822:android:6a972bc642ef9da156b8df",
+        "android_client_info": {
+          "package_name": "com.example.flutter_rpg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCt8z8qoPPUu0wMaqIfJSC9Qj5FmtdbusY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
